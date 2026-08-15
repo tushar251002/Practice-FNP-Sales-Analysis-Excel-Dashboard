@@ -8,7 +8,7 @@ occasions, categories, cities and monthly sales trends.
 
 ## 📸 Dashboard Preview
 
-![Sales Analysis Dashboard](Practice Sales Analysis.png)
+[Sales Analysis Dashboard](Practice%20Sales%20Analysis.png)
 
 ## 🎯 Project Objective
 
